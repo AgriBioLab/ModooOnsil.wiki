@@ -31,7 +31,8 @@
 | `test` | 테스트 코드 추가 · 수정 | `test: 온실 서비스 단위 테스트 추가 (SCRUM-184)` |
 | `docs` | 문서 · Wiki · README 수정 | `docs: 협업 규칙 문서 추가 (SCRUM-202)` |
 | `chore` | 설정 · 라이브러리 변경 | `chore: .gitignore 추가 (SCRUM-101)` |
-| `release` | 	자동 배포 워크플로, 배포 스크립트, 운영 설정 변경 | `release: master 병합 시 EC2 자동 배포 설정 (SCRUM-211)` |
+| `release` | 	운영 버전 출시 또는 버전·태그·변경 로그 정리 | `	release: 재배일지·온실 환경 이슈 개선 버전 출시 (SCRUM-219)` |
+| `deploy` | 	자동 배포 워크플로·배포 스크립트·운영 서버 설정 변경 | `deploy: EC2 배포 헬스체크를 80번 포트로 변경 (SCRUM-xxx)` |
 
 ---
 
